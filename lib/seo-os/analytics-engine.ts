@@ -93,24 +93,14 @@ export async function getPerformanceReport(): Promise<GSCReport[]> {
     return res.data.rows.map((row: any) => {
       const rawUrl = row.keys[0];
       let cleanUrl = rawUrl;
-      
-      const prefixes = [
-        siteUrl,
-        siteUrl.endsWith('/') ? siteUrl.slice(0, -1) : siteUrl + '/',
-        'https://usmantrades.co.uk/',
-        'https://usmantrades.co.uk',
-        'https://www.usmantrades.co.uk/',
-        'https://www.usmantrades.co.uk'
-      ];
 
-      for (const prefix of prefixes) {
-        if (cleanUrl.startsWith(prefix)) {
-          cleanUrl = cleanUrl.slice(prefix.length);
-          break;
-        }
+      try {
+        const parsed = new URL(rawUrl);
+        cleanUrl = parsed.pathname + parsed.search;
+      } catch {
+        if (!cleanUrl.startsWith('/')) cleanUrl = '/' + cleanUrl;
       }
 
-      if (!cleanUrl.startsWith('/')) cleanUrl = '/' + cleanUrl;
       cleanUrl = cleanUrl.replace(/\/+/g, '/');
 
       return {

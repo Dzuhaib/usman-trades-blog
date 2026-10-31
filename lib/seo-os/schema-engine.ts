@@ -11,9 +11,21 @@ interface OrganizationConfig {
 
 const ORG_CONFIG: OrganizationConfig = {
   name: "Usman Trades",
-  url: "https://www.usmantrades.co.uk",
-  logo: "https://www.usmantrades.co.uk/favicon.ico",
+  url: "https://usmantrades.co.uk",
+  logo: "https://usmantrades.co.uk/favicon.ico",
 };
+
+function toIsoDate(value: string): string {
+  const d = new Date(value);
+  if (isNaN(d.getTime())) return value;
+  if (!/\d{1,2}:\d{2}/.test(value)) {
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
+  return d.toISOString();
+}
 
 export function generateBlogSchema(post: {
   title: string;
@@ -30,8 +42,8 @@ export function generateBlogSchema(post: {
     "headline": post.title,
     "description": post.excerpt,
     "image": post.image,
-    "datePublished": post.date,
-    "dateModified": post.updatedAt,
+    "datePublished": toIsoDate(post.date),
+    "dateModified": toIsoDate(post.updatedAt),
     "author": {
       "@type": "Person",
       "name": post.author.name,

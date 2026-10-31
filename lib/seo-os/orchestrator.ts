@@ -96,12 +96,12 @@ async function handleArticleWorkflow(task: RoadmapTask, roadmap: RoadmapData): P
         await saveRoadmap(roadmap);
         const slug = task.keyword.toLowerCase().replace(/ /g, '-').replace(/[^\w-]/g, '').replace(/-+/g, '-').replace(/^-|-$/g, '');
         const res = await publishArticle(slug, task.keyword, task.finalContent, 'Risk Management');
-        if (res.success) {
+        if (res.success && res.url) {
             task.status = 'completed';
             task.publishedUrl = res.url;
             task.pipeline = updateStep(task.pipeline, 'Publish Agent', 'completed', `Live: ${res.url}`);
             await saveRoadmap(roadmap);
-            await requestIndexing(`https://usmantrades.co.uk${res.url}`);
+            await requestIndexing(res.url);
         }
         return true;
     }
@@ -126,12 +126,12 @@ async function handleGlossaryWorkflow(task: RoadmapTask, roadmap: RoadmapData): 
          await saveRoadmap(roadmap);
          const slug = task.keyword.toLowerCase().replace(/ /g, '-').replace(/[^\w-]/g, '');
          const res = await publishArticle(slug, task.keyword, task.reviewedContent, 'Glossary');
-         if (res.success) {
+         if (res.success && res.url) {
             task.status = 'completed';
             task.publishedUrl = res.url;
             task.pipeline = updateStep(task.pipeline, 'Publish Agent', 'completed', `Live: ${res.url}`);
             await saveRoadmap(roadmap);
-            await requestIndexing(`https://usmantrades.co.uk${res.url}`);
+            await requestIndexing(res.url);
          }
          return true;
     }
@@ -175,7 +175,7 @@ async function handleOptimizationWorkflow(task: RoadmapTask, roadmap: RoadmapDat
 
     task.pipeline = updateStep(task.pipeline, 'Submission Agent', 'active', 'Pinging GSC...');
     await saveRoadmap(roadmap);
-    await requestIndexing(`https://usmantrades.co.uk/`);
+    await requestIndexing('/');
     task.status = 'completed';
     task.completedAt = new Date().toISOString();
     task.pipeline = updateStep(task.pipeline, 'Submission Agent', 'completed', 'Re-index requested.');
@@ -305,7 +305,7 @@ export async function cleanupMissingUrls() {
   const reports = await getPerformanceReport();
   const missingUrls = await getMissingUrls(reports);
   for (const url of missingUrls) {
-    await requestIndexing(`https://usmantrades.co.uk${url}`);
+    await requestIndexing(url);
     await new Promise(resolve => setTimeout(resolve, 500));
   }
   await logAgentAction('Submission Agent', 'success', `Submitted ${missingUrls.length} missing URLs.`);

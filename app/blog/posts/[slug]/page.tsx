@@ -13,6 +13,12 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
+export const revalidate = 3600;
+
+export function generateStaticParams() {
+  return BLOG_POSTS.map((post) => ({ slug: post.slug }));
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
@@ -25,6 +31,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     keywords: [post.category, post.title.split(' ').slice(0, 3).join(' '), 'trading', 'forex', 'gold', 'XAUUSD', 'risk management'],
     alternates: {
       canonical: `/blog/posts/${slug}`,
+    },
+    openGraph: {
+      type: 'article',
+      url: `/blog/posts/${slug}`,
+      title: post.title,
+      description: post.excerpt,
+      siteName: 'Usman Trades',
+      locale: 'en_GB',
     },
   };
 }
@@ -93,7 +107,7 @@ export default async function BlogPostPage({ params }: Props) {
     date: post.date,
     updatedAt: post.updatedAt,
     route: post.route,
-    author: { name: post.author.name, url: 'https://www.usmantrades.co.uk/about' },
+    author: { name: post.author.name, url: 'https://usmantrades.co.uk/about' },
   });
 
   const relatedPosts = getRelatedPosts(slug, post.category);
