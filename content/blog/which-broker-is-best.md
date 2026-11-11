@@ -68,7 +68,7 @@ IC Markets is widely regarded as one of the best forex brokers for professional 
 **News Trading:** Fully supported with no restrictions on trading during news events
 **Slippage Policy:** Market execution with no requotes
 **Minimum Deposit:** $200
-**Website:** https://www.icmarkets.com
+**Website:** [Visit IC Markets](https://www.icmarkets.com)
 
 IC Markets is particularly well-suited for scalpers and algorithmic traders due to their ultra-low latency execution and deep liquidity. They use Equinix servers in New York, London, and Tokyo, ensuring minimal latency for traders worldwide. During high-impact news events, IC Markets maintains tight spreads and reliable execution, making them a top choice for news traders.
 
@@ -84,7 +84,7 @@ Pepperstone is an Australian forex broker founded in 2010 and regulated by ASIC 
 **News Trading:** Fully supported, no restrictions during news events
 **Slippage Policy:** Market execution with no requotes
 **Minimum Deposit:** $200
-**Website:** https://www.pepperstone.com
+**Website:** [Visit Pepperstone](https://www.pepperstone.com)
 
 Pepperstone excels in providing a comprehensive trading ecosystem. They offer TradingView integration, advanced charting tools, and excellent customer support. During high-impact news events, Pepperstone maintains reliable execution with minimal slippage. Their Razor account is particularly popular among experienced traders due to the combination of low spreads and competitive commissions.
 
@@ -100,7 +100,7 @@ Exness is a global forex broker founded in 2008 and regulated by multiple author
 **News Trading:** Supported with some restrictions during major news events
 **Slippage Policy:** Market execution with occasional requotes during extreme volatility
 **Minimum Deposit:** $10
-**Website:** https://one.exnessonelink.com/a/xdb6tyvp9o?source=app
+**Website:** [Open an Exness account](https://one.exnessonelink.com/a/xdb6tyvp9o?source=app)
 
 Exness stands out for its extremely flexible leverage options and low minimum deposit requirements. They offer unlimited leverage on certain account types, which appeals to traders seeking to maximize their position sizing. However, traders should exercise caution with high leverage. During high-impact news events, Exness may experience some execution delays, but overall remains reliable.
 
@@ -116,7 +116,7 @@ XM is a forex and CFD broker founded in 2009 and regulated by ASIC, CySEC, and I
 **News Trading:** Fully supported, no restrictions during news events
 **Slippage Policy:** Market execution with guaranteed no requotes
 **Minimum Deposit:** $5
-**Website:** https://www.xmwebsite.net/referral?token=C_IlCcuO5Nvz5IJWNIfJsQ
+**Website:** [Open an XM account](https://www.xmwebsite.net/referral?token=C_IlCcuO5Nvz5IJWNIfJsQ)
 
 XM is particularly popular among beginner traders due to their extensive educational resources, including free webinars, tutorials, and daily market analysis. Their no-requote policy ensures that orders are executed at the requested price or better. During high-impact news events, XM maintains reliable execution, making them suitable for news traders of all experience levels.
 
@@ -132,7 +132,7 @@ Forex.com is one of the oldest and most established forex brokers, operated by G
 **News Trading:** Fully supported, no restrictions during news events
 **Slippage Policy:** Market execution with minimal slippage
 **Minimum Deposit:** $50
-**Website:** https://www.forex.com
+**Website:** [Visit Forex.com](https://www.forex.com)
 
 Forex.com is an excellent choice for US-based traders who need CFTC-regulated brokers. They offer institutional-grade execution and deep liquidity pools. During high-impact news events, Forex.com maintains stable spreads and reliable execution. Their Advanced Trading platform provides professional tools for serious traders.
 
@@ -148,7 +148,7 @@ OANDA is one of the most respected forex brokers in the industry, founded in 199
 **News Trading:** Fully supported, no restrictions during news events
 **Slippage Policy:** Market execution with transparent pricing
 **Minimum Deposit:** $0
-**Website:** https://www.oanda.com
+**Website:** [Visit OANDA](https://www.oanda.com)
 
 OANDA is known for its exceptional transparency. They publish their historical currency data publicly and offer the Currency Converter tool. During high-impact news events, OANDA maintains consistent spreads and reliable execution. Their OANDA Trade platform provides advanced charting and analysis tools. The zero minimum deposit makes them accessible to all traders.
 
@@ -164,7 +164,7 @@ AvaTrade is an Irish forex and CFD broker founded in 2006 and regulated by ASIC,
 **News Trading:** Supported, some restrictions during major news events
 **Slippage Policy:** Market execution with minimal slippage
 **Minimum Deposit:** $100
-**Website:** https://www.avatrade.com
+**Website:** [Visit AvaTrade](https://www.avatrade.com)
 
 AvaTrade stands out for its diverse platform options, including AvaOptions for options trading and AvaTradeGO for mobile trading. Their social trading features allow traders to follow and copy successful traders. During high-impact news events, AvaTrade maintains reliable execution, though some traders may experience slightly wider spreads.
 
@@ -180,7 +180,7 @@ Tickmill is a UK-based forex broker founded in 2014 and regulated by the FCA and
 **News Trading:** Fully supported, no restrictions during news events
 **Slippage Policy:** Market execution with no requotes
 **Minimum Deposit:** $100
-**Website:** https://www.tickmill.com
+**Website:** [Visit Tickmill](https://www.tickmill.com)
 
 Tickmill is particularly popular among professional traders and algorithmic traders due to their ultra-low trading costs. Their Pro account offers some of the tightest spreads in the industry combined with competitive commissions. During high-impact news events, Tickmill maintains exceptional execution quality with minimal slippage and no requotes.
 
@@ -196,7 +196,7 @@ JustMarkets is a global forex and CFD broker founded in 2008 (originally as Just
 **News Trading:** Supported, spreads may widen during major news events
 **Slippage Policy:** Market execution
 **Minimum Deposit:** $10
-**Website:** https://one.justmarkets.link/a/tjuzeu05vo
+**Website:** [Open a JustMarkets account](https://one.justmarkets.link/a/tjuzeu05vo)
 
 JustMarkets is a good fit for traders who want to start small without giving up tight spreads. Their Raw Spread account combines institutional-style pricing with a low minimum deposit, and flexible leverage makes it easy to scale position sizes as your account grows. During high-impact news events, spreads can widen, so plan your entries accordingly.
 
