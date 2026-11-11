@@ -412,6 +412,19 @@ slug: "fed-press-conference-xau-usd",
       image: { url: "/blog images/blog5/cpi-14-oct-gold-4216-resistance-forecast.jpg", alt: "Gold XAUUSD chart under a magnifying glass on a trading desk ahead of the October 14 US CPI release" },
       content: "Gold has spent the better part of two weeks clawing its way back from the early October lows, and on October 13 it was trading around $4,179. The September US CPI report on October 14 is the next test.",
       author: { name: "MUHAMMAD USMAN", role: "Senior Market Analyst", bio: "Professional macro trader with 12+ years of experience specializing in XAUUSD and global liquidity cycles." }
+    },
+    {
+      slug: "fed-rate-hike-december-bitcoin-forex",
+      title: "Could the Federal Reserve Raise Rates in December? What It Means for Bitcoin and Forex",
+      excerpt: "The December 8-9 FOMC meeting could reshape Bitcoin and forex markets. We break down the inflation and employment data, the 25 vs 50 basis point debate, three rate scenarios, and what each would mean for BTC/USD, DXY, EUR/USD, GBP/USD, and USD/JPY.",
+      category: "Bitcoin Trading",
+      date: "November 12, 2026",
+      updatedAt: "November 12, 2026",
+      readTime: "17 min read",
+      route: "/blog/posts/fed-rate-hike-december-bitcoin-forex",
+      image: { url: "/blog images/Could the Federal Reserve Raise Rates in December What It Means for Bitcoin and Forex.png", alt: "Federal Reserve building with Bitcoin and forex charts representing the December FOMC rate decision impact" },
+      content: "Financial markets rarely agree on anything as completely as they are currently focused on the Federal Reserve's December 8-9 FOMC meeting. After months of speculation about whether the central bank has finished tightening, a series of hotter-than-expected economic readings has put a rate increase back on the table.",
+      author: { name: "MUHAMMAD USMAN", role: "Senior Market Analyst", bio: "Professional macro trader with 12+ years of experience specializing in XAUUSD and global liquidity cycles." }
     }
   ];
 
