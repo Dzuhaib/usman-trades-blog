@@ -265,8 +265,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "which-broker-is-best",
-    title: "Which Broker is Best for Forex Trading? 2026 Complete Comparison",
-    excerpt: "Choosing the right forex broker is one of the most important decisions you will ever make. We compare IC Markets, Pepperstone, Exness, XM, Forex.com, OANDA, AvaTrade, and Tickmill with detailed breakdowns of spreads, commissions, leverage, and news trading conditions.",
+    title: "Which Broker is Best for Forex Trading? 2027 Complete Comparison",
+    excerpt: "Choosing the right forex broker is one of the most important decisions you will ever make. We compare IC Markets, Pepperstone, Exness, XM, Forex.com, OANDA, AvaTrade, Tickmill, and JustMarkets with detailed breakdowns of spreads, commissions, leverage, and news trading conditions.",
     category: "Broker Reviews",
     date: "September 12, 2026",
     updatedAt: "September 12, 2026",
