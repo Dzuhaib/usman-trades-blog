@@ -86,7 +86,7 @@ Certain topics are strictly prohibited for AdSense monetization.
 ### Our Approach
 - All content is **educational only** — teaching risk management and market mechanics
 - No trade signals are ever given
-- No specific broker or platform is endorsed
+- Broker content is comparison-only, not a recommendation, and must state clearly that no compensation is received
 - All examples are hypothetical and for learning purposes
 
 ---
@@ -205,5 +205,14 @@ Every article must be reviewed before publishing:
 
 ---
 
-**Last Updated:** June 2026
+## 11. Consent Management and Ad Code
+
+- The AdSense script is loaded in the document `<head>` so Google can verify the site and serve ads.
+- For UK/EEA visitors, Google requires a **Google-certified CMP**. Enable **Privacy & messaging (Funding Choices)** in the AdSense account and publish a message for `usmantrades.co.uk`. The footer "Cookie Settings" button opens Google's revocation message when Funding Choices is active.
+- Keep `public/ads.txt` at the domain root with the publisher ID (`ca-pub-5017133932206570`).
+- Do not add ad units until the account is approved. Placeholder "Advertisement" boxes are not part of the approved setup.
+
+---
+
+**Last Updated:** December 2026
 **Author:** Muhammad Usman, Senior Market Analyst

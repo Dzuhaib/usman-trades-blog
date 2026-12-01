@@ -133,8 +133,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "xau-usd-technical-analysis",
-    title: "Gold/XAU/USD Technical Analysis â€” Key Support at $4,356 and Resistance at $4,422â€“$4,447",
-    excerpt: "A comprehensive technical analysis of XAU/USD focusing on the critical $4,356 support and $4,422â€“$4,447 resistance zones. Learn about moving averages, MACD, Ichimoku Cloud, and Head and Shoulders patterns.",
+    title: "Gold/XAU/USD Technical Analysis - Key Support at $4,356 and Resistance at $4,422-$4,447",
+    excerpt: "A comprehensive technical analysis of XAU/USD focusing on the critical $4,356 support and $4,422-$4,447 resistance zones. Learn about moving averages, MACD, Ichimoku Cloud, and Head and Shoulders patterns.",
     category: "Technical Analysis",
     date: "September 15, 2026",
     updatedAt: "September 15, 2026",
@@ -170,7 +170,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "position-sizing",
     title: "Position Sizing Formula: How to Calculate Your Lot Size",
-    excerpt: "Professional trading is not about predicting the next move. It is about managing the mathematical risk of every execution you take. The most common reason retail traders fail within their first year is not a lack of strategy, but a fundamental misunderstanding of position sizing. If you are entering trades based on a gut feeling about lot size, or worse, using the same lot size for every trade regardless of the stop loss distance, you are essentially gambling against a house that has better odds than you. In this guide, we will break down the exact mathematical formula used by institutional risk managers to ensure that no single trade can ever cause a catastrophic drawdown to your account. ## The Foundation: Why Pips Do Not Matter, But Dollars Do Many beginners focus on how many pips they won or lost. In reality, pips are a relative measure. A 50 pip...",
+    excerpt: "Stop guessing your trade size. Learn the exact position sizing formula professionals use to calculate lot sizes for Forex, Gold, and Bitcoin based on your account risk.",
     category: "Risk Management",
     date: "May 29, 2026",
     updatedAt: "May 29, 2026",
@@ -182,7 +182,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-invest-in-gold-for-beginners",
     title: "How to Invest in Gold for Beginners: The Senior Analyst Guide to XAUUSD",
-    excerpt: "Gold is the only financial asset that is not someone else's liability. While beginners often approach gold with a buy and hold mentality similar to blue chip stocks, the XAUUSD market is a sophisticated arena driven by macro economic forces, institutional liquidity cycles, and complex mathematical correlations. To invest in gold successfully, one must transition from a retail mindset to an institutional one. In this comprehensive guide, we will strip away the shiny object allure and look at the cold, hard mathematics and macro drivers that define professional gold investing. ## The Macro Foundations: Why Gold Actually Moves To the uninitiated, gold seems to move on news or geopolitical tension. While these factors play a role, they are often secondary to the fundamental mechanics of the global financial system. A senior analyst looks at two primary drivers: Real Yields and the US Dollar Index (DXY). Understanding these drivers is essential...",
+    excerpt: "Learn how to invest in gold with a practical XAU/USD guide covering macro drivers, real yields, the US dollar, and risk management for beginners.",
     category: "Gold (XAUUSD) Analysis",
     date: "June 16, 2026",
     updatedAt: "June 16, 2026",
@@ -194,7 +194,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "what-is-forex",
     title: "What is Forex Trading? A Simple Guide to the Global Market",
-    excerpt: "The Foreign Exchange market, or Forex, is the largest financial market in the world, with over $7 trillion traded every single day. To put that in perspective, the New York Stock Exchange handles a mere fraction of that volume. But what actually happens in the Forex market? Is it just people swapping currency at the airport? Not quite. In this guide, we will demystify Forex trading and explain how you can participate in this global arena with a professional mindset. ## The Core Concept: Trading Value, Not Paper When you trade Forex, you are essentially betting on the economic health of one country relative to another. You are always trading a Currency Pair. For example, in the EUR/USD pair, you are buying the Euro and selling the US Dollar simultaneously. If you believe the European economy will outperform the US economy, you Go Long (Buy) EUR/USD. If you think the...",
+    excerpt: "Learn how the foreign exchange market actually works. We explain currency pairs, liquidity, market participants, and the hidden costs of trading in plain English.",
     category: "Forex Education",
     date: "June 1, 2026",
     updatedAt: "June 1, 2026",
@@ -206,7 +206,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "bitcoin-risk-management",
     title: "Bitcoin Risk Management: How to Handle Crypto Volatility",
-    excerpt: "Bitcoin is often called Digital Gold, but from a trading perspective, it behaves more like a tech stock on steroids. While the S&P 500 might move 1% in a day, Bitcoin can easily move 5% to 10% in a matter of hours. This volatility is what attracts traders, but it is also what destroys accounts that lack a rigorous risk management framework. In this guide, we will discuss how to trade Bitcoin without letting its famous volatility liquidate your portfolio. ## Volatility is a Feature, Not a Bug The first step in managing Bitcoin risk is accepting that volatility is part of the package. Bitcoin's relatively small market cap compared to the global bond or gold markets means that whale transactions can cause significant price swings. A single large sell order from a holder can move the market by 2% or 3%. Instead of fearing this, we use Dynamic Position...",
+    excerpt: "Bitcoin volatility can destroy an account without a clear risk framework. Learn dynamic position sizing, stop-loss placement, and leverage limits for crypto trading.",
     category: "Bitcoin Trading",
     date: "July 8, 2026",
     updatedAt: "July 8, 2026",
@@ -218,7 +218,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "trading-mindset",
     title: "Trading Psychology: How to Keep a Cool Head in the Market",
-    excerpt: "You can have the most advanced trading algorithm in the world, but if the person clicking the button is emotionally unstable, the strategy will fail. Trading is 20% strategy and 80% psychology. The market is a giant mirror; it reflects your insecurities, your greed, and your lack of discipline back at you in the form of losses. In this guide, we will explore the psychological traps that catch 90% of traders and how you can reprogram your brain for consistent success. ## The Two Villains: Fear and Greed The human brain is wired for survival, not for trading. In the wild, fear kept us from being eaten by predators. In the market, fear causes us to close winning trades too early (fear of losing what we have) or hesitate on perfect entries (fear of being wrong). Greed, on the other hand, makes us ignore our risk management. It whispers that...",
+    excerpt: "Master your emotions while trading. Learn how to overcome fear, greed, and revenge trading to build a disciplined, probabilistic approach to the markets.",
     category: "Trading Psychology",
     date: "August 14, 2026",
     updatedAt: "August 14, 2026",
@@ -230,7 +230,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "support-resistance",
     title: "Technical Analysis: Finding High-Probability Entry Zones",
-    excerpt: "Technical analysis is often misunderstood as drawing lines on a chart and hoping they work. In reality, professional technical analysis is the study of human behavior and institutional intent. Indicators like the RSI or MACD are lagging, they tell you what happened in the past. To find high probability entry zones, we must look at leading price action and understand where large institutional orders are likely to be placed. In this guide, we will move past basic retail patterns and look at how the smart money actually enters the market. You will learn to identify supply and demand zones, understand order blocks, and use multi-timeframe confluence to find entries with the highest probability of success. ## Supply and Demand: The Only Real Indicator Every price move is the result of an imbalance between buyers and sellers. When there are more buyers than sellers, price goes up. When there are more...",
+    excerpt: "Move past basic trendlines. Learn to identify supply and demand zones, order blocks, and multi-timeframe confluence to find higher-probability entries.",
     category: "Technical Analysis",
     date: "September 5, 2026",
     updatedAt: "September 5, 2026",
@@ -242,7 +242,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "cpi-news-and-markets",
     title: "CPI News and How It Affects the Forex Market",
-    excerpt: "The Consumer Price Index is one of the most impactful economic releases that moves the Forex market. Every month, traders around the world watch the clock as the data hits the wires, knowing that a single report can send currency pairs flying in either direction. If you trade Forex, understanding CPI is not optional, it is essential. In this guide, we will break down what CPI actually is, how it moves currency markets, and share a real world story that shows just how powerful this data release can be. ## What is CPI The Consumer Price Index measures the average change in prices that consumers pay for goods and services over time. When CPI rises, it means inflation is increasing and the cost of living is going up. When CPI falls, prices are stabilizing or dropping. Central banks like the Federal Reserve and the European Central Bank use CPI data...",
+    excerpt: "CPI is one of the most market-moving economic releases. Learn what the Consumer Price Index measures, why it moves Forex, and how to trade around it responsibly.",
     category: "Forex Education",
     date: "September 11, 2026",
     updatedAt: "September 11, 2026",
@@ -254,7 +254,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "ppi-news-and-markets",
     title: "PPI News and How It Affects the Forex Market",
-    excerpt: "The Producer Price Index is one of the most important economic indicators that moves the Forex market. While many traders focus on the Consumer Price Index, the Producer Price Index provides an earlier signal of inflationary pressures in the economy. Understanding PPI is essential for any Forex trader who wants to anticipate market moves before they happen. In this guide, we will break down what PPI actually is, how it moves currency markets, and share a real world story that shows just how powerful this data release can be. ## What is PPI The Producer Price Index measures the average change in selling prices received by domestic producers for their output. Unlike the Consumer Price Index which tracks prices at the retail level, PPI tracks prices at the wholesale or producer level. This means PPI often serves as a leading indicator for consumer inflation. When producers face higher costs for...",
+    excerpt: "PPI provides an early signal of inflationary pressure. Learn what the Producer Price Index measures, how it moves Forex markets, and how to prepare for the release.",
     category: "Forex Education",
     date: "September 11, 2026",
     updatedAt: "September 11, 2026",
@@ -265,7 +265,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "which-broker-is-best",
-    title: "Which Broker is Best for Forex Trading? 2027 Complete Comparison",
+    title: "Which Broker is Best for Forex Trading? 2026/2027 Complete Comparison",
     excerpt: "Choosing the right forex broker is one of the most important decisions you will ever make. We compare IC Markets, Pepperstone, Exness, XM, Forex.com, OANDA, AvaTrade, Tickmill, and JustMarkets with detailed breakdowns of spreads, commissions, leverage, and news trading conditions.",
     category: "Broker Reviews",
     date: "September 12, 2026",
@@ -384,7 +384,7 @@ slug: "fed-press-conference-xau-usd",
       readTime: "55 min read",
       route: "/blog/posts/can-gold-rise-during-high-inflation",
       image: { url: "/blog images/blog4/pexels-jakubzerdzicki-27075161.jpg", alt: "Gold price chart during high inflation on trading screen" },
-      content: "Gold and inflation have a complicated relationship. The popular narrative says that when inflation rises, gold rises with it â€” but the reality on trading screens is often different.",
+      content: "Gold and inflation have a complicated relationship. The popular narrative says that when inflation rises, gold rises with it - but the reality on trading screens is often different.",
       author: { name: "MUHAMMAD USMAN", role: "Senior Market Analyst", bio: "Professional macro trader with 12+ years of experience specializing in XAUUSD and global liquidity cycles." }
     },
     {

@@ -4,7 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieConsent from "@/components/CookieConsent";
-import AdSenseScript from "@/components/AdSenseScript";
+import { ADSENSE_CLIENT, ADSENSE_SRC } from "@/lib/adsense-consent";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -77,6 +77,9 @@ export const metadata: Metadata = {
   verification: {
     google: "TzW6oxoWedZLWUyLtbiNxONBmwfnrqGOrPtoKI5_zJY",
   },
+  other: {
+    "google-adsense-account": ADSENSE_CLIENT,
+  },
 };
 
 // JSON-LD Structured Data for the entire website
@@ -116,6 +119,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} h-full antialiased`}>
       <head>
         <WebsiteJsonLd />
+        <script async src={ADSENSE_SRC} crossOrigin="anonymous" />
       </head>
       <body className="min-h-full flex flex-col bg-white text-primary selection:bg-accent/15 overflow-x-hidden">
         <Header />
@@ -123,7 +127,6 @@ export default function RootLayout({
           {children}
         </main>
         <CookieConsent />
-        <AdSenseScript />
         <Footer />
       </body>
     </html>

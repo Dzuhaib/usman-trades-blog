@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ComponentType } from 'react';
 import Link from 'next/link';
 import { BLOG_POSTS, CATEGORIES, BLOG_POST_IMAGES } from '@/lib/blogData';
 import { TOOLS } from '@/lib/toolsData';
@@ -6,10 +7,9 @@ import Image from 'next/image';
 import { Calendar, Clock, User, Calculator, ShieldAlert, BarChart3, TrendingUp, ArrowLeftRight, Coins, TrendingDown, Lock, Scale, Clock as ClockIcon, ArrowRight, Sparkles, ShieldCheck, BookOpen, TrendingUp as TrendingUpIcon, Globe, DollarSign, PieChart, Target, Award } from 'lucide-react';
 import dynamic from 'next/dynamic';
 
-const LiveTicker = dynamic(() => import('@/components/LiveTicker'));
 const MiniRiskTerminal = dynamic(() => import('@/components/MiniRiskTerminal'));
 
-const ICON_MAP: Record<string, any> = {
+const ICON_MAP: Record<string, ComponentType<{ className?: string }>> = {
   'Lot Size Calculator': Calculator,
   'Risk Calculator': ShieldAlert,
   'Pip Calculator': BarChart3,
@@ -99,13 +99,6 @@ export default async function Home() {
           </div>
         </div>
       </section>
-
-      {/* Live Ticker */}
-      <div className="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-12">
-        <div className="mt-[-16px] md:mt-[-24px] relative z-20">
-          <LiveTicker />
-        </div>
-      </div>
 
       {/* Main Content */}
       <main className="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-12 space-y-10 md:space-y-16 py-8 md:py-12">

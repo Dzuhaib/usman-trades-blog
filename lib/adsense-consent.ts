@@ -55,24 +55,3 @@ export function openConsentBanner(): void {
   if (!hasWindow()) return;
   window.dispatchEvent(new CustomEvent(OPEN_EVENT));
 }
-
-export function loadAdSenseScript(): void {
-  if (!hasWindow()) return;
-  if (document.getElementById('adsense-script')) return;
-
-  const script = document.createElement('script');
-  script.id = 'adsense-script';
-  script.async = true;
-  script.crossOrigin = 'anonymous';
-  script.src = ADSENSE_SRC;
-  document.head.appendChild(script);
-}
-
-export function removeAdSenseScript(): void {
-  if (!hasWindow()) return;
-  const script = document.getElementById('adsense-script');
-  if (script) {
-    script.remove();
-    document.getElementById('google_ads_container_slot')?.remove();
-  }
-}

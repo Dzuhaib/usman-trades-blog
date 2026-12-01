@@ -470,7 +470,7 @@ A: There is no single most important factor. Gold is influenced by multiple inte
 
 **Q: Does inflation always make gold go up?**
 
-A: No. Higher inflation does not always mean higher gold prices. If inflation triggers expectations of aggressive rate hikes, the negative impact of higher rates on gold can outweigh the positive impact of inflation on gold. The relationship depends on the interest rate environment and the Fed's expected response.
+A: No. Higher inflation does not always mean higher gold prices. The relationship depends on the interest rate environment and the Fed's expected response.
 
 **Q: Why does gold sometimes rise when the stock market falls?**
 

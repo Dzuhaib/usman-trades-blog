@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ComponentType } from 'react';
 import Link from 'next/link';
 import { 
   Calculator, 
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
   },
 };
 
-const ICON_MAP: Record<string, any> = {
+const ICON_MAP: Record<string, ComponentType<{ className?: string }>> = {
   'Lot Size Calculator': Calculator,
   'Risk Calculator': ShieldAlert,
   'Pip Calculator': BarChart3,

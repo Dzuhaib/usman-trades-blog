@@ -191,7 +191,7 @@ export default function TermsOfService() {
         <h2 className="text-xl font-bold text-primary">16. Contact Us</h2>
         <p>
           If you have questions about these Terms of Service, please contact us at{' '}
-          <a href="mailto:zuhaibahmed3213951@gmail.com" className="text-accent underline font-semibold">zuhaibahmed3213951@gmail.com</a> or by phone on{' '}
+          <a href="mailto:contact@usmantrades.co.uk" className="text-accent underline font-semibold">contact@usmantrades.co.uk</a> or by phone on{' '}
           <a href="tel:+923390349804" className="text-accent underline font-semibold">+923390349804</a>. For information about how we handle data, please see our{' '}
           <Link href="/privacy-policy" className="text-accent underline font-semibold">Privacy Policy</Link> and{' '}
           <Link href="/disclaimer" className="text-accent underline font-semibold">Risk Disclaimer</Link>.

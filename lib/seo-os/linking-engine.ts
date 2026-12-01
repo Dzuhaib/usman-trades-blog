@@ -11,7 +11,7 @@ interface InternalLink {
 
 export const LINK_MAP: InternalLink[] = [
   { keyword: "lot size calculator", href: "/tools/lot-size-calculator", label: "Lot Size Calculator" },
-  { keyword: "risk management guide", href: "/blog/posts/best-risk-percentage", label: "Risk Management Guide" },
+  { keyword: "risk management guide", href: "/blog/posts/position-sizing", label: "Risk Management Guide" },
   { keyword: "pip value calculator", href: "/tools/pip-calculator", label: "Pip Value Estimator" },
   { keyword: "drawdown calculator", href: "/tools/drawdown-calculator", label: "Drawdown Calculator" },
   { keyword: "bitcoin risk guide", href: "/blog/posts/bitcoin-risk-management", label: "Bitcoin Risk Guide" },

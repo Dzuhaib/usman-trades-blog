@@ -38,8 +38,8 @@ export default function RiskRewardCalculator() {
       }
     }
 
-    let riskDiff = Math.abs(entryPrice - stopLoss);
-    let rewardDiff = Math.abs(takeProfit - entryPrice);
+    const riskDiff = Math.abs(entryPrice - stopLoss);
+    const rewardDiff = Math.abs(takeProfit - entryPrice);
 
     let calculatedRisk = 0;
     let calculatedReward = 0;

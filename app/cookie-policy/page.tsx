@@ -144,7 +144,7 @@ export default function CookiePolicy() {
         </p>
         <p>
           If you want to exercise your right to object to or restrict processing, or to withdraw consent, you can also contact us at{' '}
-          <a href="mailto:zuhaibahmed3213951@gmail.com" className="text-accent underline font-semibold">zuhaibahmed3213951@gmail.com</a>. Under the UK GDPR you also have the right to complain to the Information Commissioner&rsquo;s Office at{' '}
+          <a href="mailto:contact@usmantrades.co.uk" className="text-accent underline font-semibold">contact@usmantrades.co.uk</a>. Under the UK GDPR you also have the right to complain to the Information Commissioner&rsquo;s Office at{' '}
           <a href="https://ico.org.uk" className="text-accent underline font-semibold" target="_blank" rel="noopener noreferrer">ico.org.uk</a>.
         </p>
       </section>
@@ -167,7 +167,7 @@ export default function CookiePolicy() {
         <h2 className="text-xl font-bold text-primary">9. Contact Us</h2>
         <p>
           If you have any questions about this Cookie Policy or about the cookies we use, contact us at{' '}
-          <a href="mailto:zuhaibahmed3213951@gmail.com" className="text-accent underline font-semibold">zuhaibahmed3213951@gmail.com</a> or visit our{' '}
+          <a href="mailto:contact@usmantrades.co.uk" className="text-accent underline font-semibold">contact@usmantrades.co.uk</a> or visit our{' '}
           <Link href="/contact" className="text-accent underline font-semibold">Contact page</Link>. You may also read our{' '}
           <Link href="/privacy-policy" className="text-accent underline font-semibold">Privacy Policy</Link> for more detail on how we handle personal data.
         </p>

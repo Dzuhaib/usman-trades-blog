@@ -122,7 +122,7 @@ When the FOMC signals that it expects to lower interest rates or maintain them a
 
 ### Potential Decline in Treasury Yields
 
-A dovish FOMC typically leads to lower Treasury yields as the market prices in lower future interest rates. Falling yields decrease the return on bonds, making them less competitive with gold. The US 10-year Treasury yield is particularly important for gold because it represents the risk-free rate of return that investors can earn without taking equity risk.
+A dovish FOMC typically leads to lower Treasury yields as the market prices in lower future interest rates. Falling yields decrease the return on bonds, making them less competitive with gold.
 
 ### Weaker US Dollar
 
@@ -174,7 +174,7 @@ A rate cut means that the Federal Reserve has decided to decrease the cost of bo
 
 ### Why Rate Cuts Can Support Gold
 
-Rate cuts can support gold through several channels. Lower interest rates decrease the opportunity cost of holding gold, making it more attractive to investors. Lower yields make bonds less competitive with gold. A weaker dollar makes gold cheaper for foreign buyers. All of these factors can contribute to an increase in XAU/USD prices.
+Rate cuts can support gold through several channels. Lower yields make bonds less competitive with gold. A weaker dollar makes gold cheaper for foreign buyers. All of these factors can contribute to an increase in XAU/USD prices.
 
 ### Impact on USD and Treasury Yields
 

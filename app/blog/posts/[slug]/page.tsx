@@ -124,8 +124,11 @@ export default async function BlogPostPage({ params }: Props) {
   const faqs = extractFAQs(post.content);
   const faqSchema = faqs.length > 0 ? buildFAQSchema(faqs) : null;
 
-  // Split content by image placeholders [IMAGE_X]
-  const contentParts = post.content ? post.content.split(/\[IMAGE_\d+\]/) : [post.excerpt];
+  // Strip the markdown title (the page already renders an H1) and split by image placeholders.
+  const bodyContent = post.content
+    ? post.content.replace(/^\uFEFF?\s*#\s+[^\n]*(?:\r?\n)+/, '')
+    : '';
+  const contentParts = bodyContent ? bodyContent.split(/\[IMAGE_\d+\]/) : [post.excerpt];
   
   // Build images array: featured + per-post inline images (or shared fallback)
   const inlineImages = BLOG_POST_INLINE_IMAGES[slug] ?? [

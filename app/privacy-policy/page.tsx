@@ -36,7 +36,7 @@ export default function PrivacyPolicy() {
         </p>
         <p>
           If you have any questions about this policy or wish to exercise any of your rights, you can contact us at{' '}
-          <a href="mailto:zuhaibahmed3213951@gmail.com" className="text-accent underline font-semibold">zuhaibahmed3213951@gmail.com</a> or by phone on{' '}
+          <a href="mailto:contact@usmantrades.co.uk" className="text-accent underline font-semibold">contact@usmantrades.co.uk</a> or by phone on{' '}
           <a href="tel:+923390349804" className="text-accent underline font-semibold">+923390349804</a>. We aim to respond to all data requests within 30 days.
         </p>
       </section>
@@ -204,7 +204,7 @@ export default function PrivacyPolicy() {
         </p>
         <p>
           In practice, because we operate a site with no user accounts and our calculators run entirely in your browser, the personal data we hold is limited to short-lived server logs. If you would like us to delete any log data associated with you, or you want to withdraw consent for advertising cookies, contact us at{' '}
-          <a href="mailto:zuhaibahmed3213951@gmail.com" className="text-accent underline font-semibold">zuhaibahmed3213951@gmail.com</a> and we will action your request.
+          <a href="mailto:contact@usmantrades.co.uk" className="text-accent underline font-semibold">contact@usmantrades.co.uk</a> and we will action your request.
         </p>
       </section>
 
@@ -240,7 +240,7 @@ export default function PrivacyPolicy() {
         <h2 className="text-xl font-bold text-primary">15. Contact Us</h2>
         <p>
           If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, contact us at{' '}
-          <a href="mailto:zuhaibahmed3213951@gmail.com" className="text-accent underline font-semibold">zuhaibahmed3213951@gmail.com</a> or visit our{' '}
+          <a href="mailto:contact@usmantrades.co.uk" className="text-accent underline font-semibold">contact@usmantrades.co.uk</a> or visit our{' '}
           <Link href="/contact" className="text-accent underline font-semibold">Contact page</Link>. For information about the educational content we publish, please also see our{' '}
           <Link href="/editorial-policy" className="text-accent underline font-semibold">Editorial Policy</Link> and{' '}
           <Link href="/disclaimer" className="text-accent underline font-semibold">Risk Disclaimer</Link>.

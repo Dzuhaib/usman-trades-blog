@@ -91,7 +91,7 @@ export default function About() {
             </div>
             <div className="space-y-2">
               <h3 className="font-bold text-slate-900 text-sm">Email</h3>
-              <p className="text-slate-600 text-sm leading-relaxed"><a href="mailto:zuhaibahmed3213951@gmail.com" className="text-accent underline">zuhaibahmed3213951@gmail.com</a></p>
+              <p className="text-slate-600 text-sm leading-relaxed"><a href="mailto:contact@usmantrades.co.uk" className="text-accent underline">contact@usmantrades.co.uk</a></p>
             </div>
             <div className="space-y-2">
               <h3 className="font-bold text-slate-900 text-sm">Founder</h3>
@@ -130,7 +130,7 @@ export default function About() {
           <Link href="/contact" className="bg-white text-slate-900 font-bold px-8 py-3 rounded hover:bg-slate-100 transition-all text-sm">
             Contact Us
           </Link>
-          <a href="mailto:zuhaibahmed3213951@gmail.com" className="border border-white/20 text-white font-bold px-8 py-3 rounded hover:bg-white/5 transition-all text-sm flex items-center gap-2">
+          <a href="mailto:contact@usmantrades.co.uk" className="border border-white/20 text-white font-bold px-8 py-3 rounded hover:bg-white/5 transition-all text-sm flex items-center gap-2">
             <Mail className="w-4 h-4" />
             Email Support
           </a>

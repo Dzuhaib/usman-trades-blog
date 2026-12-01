@@ -26,8 +26,11 @@ export default function SmartText({ text }: SmartTextProps) {
   const blocks = text.split(/\n\n+/);
 
   const processText = (content: string) => {
+    let nodeKey = 0;
+    const nextKey = () => `st-${nodeKey++}`;
+
     // 0. Ruthless Cleanup: Remove all LaTeX, raw HTML, and Markdown artifacts
-    let cleanContent = content
+    const cleanContent = content
       .replace(/\\\[|\\\]|\\text\{|\}/g, '') // Remove basic LaTeX
       .replace(/\\frac\{(.*?)\}\{(.*?)\}/g, '$1 / $2') // Convert fractions to plain division
       .replace(/\\times/g, 'x') // Convert times symbol to 'x'
@@ -39,7 +42,7 @@ export default function SmartText({ text }: SmartTextProps) {
     let parts: (string | React.ReactNode)[] = [cleanContent];
     
     // 1. Handle Bold (**text**) and Markdown Links [text](url) inside bold
-    let tempParts: (string | React.ReactNode)[] = [];
+    const tempParts: (string | React.ReactNode)[] = [];
     for (const part of parts) {
       if (typeof part !== 'string') {
         tempParts.push(part);
@@ -51,9 +54,10 @@ export default function SmartText({ text }: SmartTextProps) {
           const inner = segment.slice(2, -2);
           const mdMatch = inner.match(/^\[(.+?)\]\((.+?)\)$/);
           if (mdMatch) {
-            tempParts.push(<strong key={Math.random()} className="font-bold text-slate-900"><Link href={mdMatch[2]} className="text-accent hover:underline font-medium">{mdMatch[1]}</Link></strong>);
+            const isExternal = /^https?:\/\//i.test(mdMatch[2]);
+            tempParts.push(<strong key={nextKey()} className="font-bold text-slate-900"><Link href={mdMatch[2]} {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer nofollow' } : {})} className="text-accent hover:underline font-medium">{mdMatch[1]}</Link></strong>);
           } else {
-            tempParts.push(<strong key={Math.random()} className="font-bold text-slate-900">{inner}</strong>);
+            tempParts.push(<strong key={nextKey()} className="font-bold text-slate-900">{inner}</strong>);
           }
         } else if (segment) {
           tempParts.push(segment.replace(/[#*]/g, ''));
@@ -73,10 +77,12 @@ export default function SmartText({ text }: SmartTextProps) {
       for (const segment of mdSegments) {
         const mdMatch = segment.match(/^\[(.+?)\]\((.+?)\)$/);
         if (mdMatch) {
+          const isExternal = /^https?:\/\//i.test(mdMatch[2]);
           mdLinkParts.push(
             <Link
-              key={Math.random()}
+              key={nextKey()}
               href={mdMatch[2]}
+              {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer nofollow' } : {})}
               className="text-accent hover:underline font-medium"
             >
               {mdMatch[1]}
@@ -104,7 +110,7 @@ export default function SmartText({ text }: SmartTextProps) {
           const [href, label] = content.split(':');
           linkParts.push(
             <Link
-              key={Math.random()}
+              key={nextKey()}
               href={href}
               className="text-accent hover:underline font-medium"
             >
@@ -173,7 +179,7 @@ export default function SmartText({ text }: SmartTextProps) {
         
         // Headers
         if (trimmed.startsWith('# ')) {
-          return <h1 key={idx} className="text-3xl md:text-5xl font-bold font-serif text-slate-900 leading-tight mt-12 mb-6">{processText(trimmed.replace('# ', ''))}</h1>;
+          return <h2 key={idx} className="text-2xl md:text-3xl font-bold font-serif text-slate-900 leading-tight mt-12 mb-6">{processText(trimmed.replace('# ', ''))}</h2>;
         }
         if (trimmed.startsWith('## ')) {
           return <h2 key={idx} className="text-2xl md:text-3xl font-bold font-serif text-slate-900 mt-10 mb-4 border-b border-slate-100 pb-2">{processText(trimmed.replace('## ', ''))}</h2>;

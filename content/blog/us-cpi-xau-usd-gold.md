@@ -340,7 +340,7 @@ Now let us look at the opposite scenario where CPI comes in significantly lower 
 
 ### Hypothetical CPI Forecast
 
-The market consensus expects headline CPI at 3.2 percent year-over-year and core CPI at 3.5 percent year-over-year. Month-over-month CPI is expected at 0.3 percent, and core CPI month-over-month at 0.3 percent.
+The market consensus expects headline CPI at 3.2 percent year-over-year and core CPI at 3.5 percent year-over-year.
 
 ### Actual CPI Result
 

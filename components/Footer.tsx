@@ -1,13 +1,8 @@
 import Link from 'next/link';
-import { InstagramIcon, FacebookIcon } from '@/components/SocialIcons';
+import { FacebookIcon } from '@/components/SocialIcons';
 import CookieSettingsButton from '@/components/CookieSettingsButton';
 
 const SOCIAL_LINKS = [
-  {
-    href: 'https://www.instagram.com/joyfx.official/',
-    label: 'Instagram',
-    icon: InstagramIcon,
-  },
   {
     href: 'https://www.facebook.com/profile.php?id=61588218661763',
     label: 'Facebook',

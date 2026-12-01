@@ -1,13 +1,7 @@
 import type { Metadata } from 'next';
-import { InstagramIcon, FacebookIcon } from '@/components/SocialIcons';
+import { FacebookIcon } from '@/components/SocialIcons';
 
 const SOCIAL_LINKS = [
-  {
-    href: 'https://www.instagram.com/joyfx.official/',
-    label: 'Instagram',
-    handle: '@joyfx.official',
-    icon: InstagramIcon,
-  },
   {
     href: 'https://www.facebook.com/profile.php?id=61588218661763',
     label: 'Facebook',
@@ -41,10 +35,10 @@ export default function Contact() {
           <div>
             <span className="text-xs font-semibold text-muted tracking-wider uppercase block mb-1">Direct Email Address</span>
             <a 
-              href="mailto:zuhaibahmed3213951@gmail.com" 
+              href="mailto:contact@usmantrades.co.uk" 
               className="text-lg font-bold text-accent hover:underline break-all"
             >
-              zuhaibahmed3213951@gmail.com
+              contact@usmantrades.co.uk
             </a>
           </div>
           <div>

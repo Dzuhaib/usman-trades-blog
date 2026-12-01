@@ -180,7 +180,7 @@ Bitcoin traders monitor the US Dollar Index (DXY) closely. A falling DXY followi
 
 ### Falling Treasury Yields
 
-Dovish FOMC policy tends to push Treasury yields lower, as the market prices in lower rates for the foreseeable future. Falling yields reduce the opportunity cost of holding Bitcoin and increase its attractiveness relative to fixed-income instruments. This dynamic is particularly important for Bitcoin because it competes with the risk-free rate for investment capital.
+Dovish FOMC policy tends to push Treasury yields lower, as the market prices in lower rates for the foreseeable future. Falling yields reduce the opportunity cost of holding Bitcoin and increase its attractiveness relative to fixed-income instruments.
 
 Bitcoin traders watch the 10-Year Treasury yield closely. When yields fall significantly following a dovish FOMC, it signals that the market is pricing in easier financial conditions for an extended period, which is generally bullish for BTC/USD.
 
@@ -851,7 +851,7 @@ Market expectations are critical because they determine the potential magnitude 
 
 Treasury yields and the US Dollar serve as confirmation signals for the market's interpretation of FOMC news. Rising yields and a strengthening Dollar are bearish for Bitcoin, while falling yields and a weakening Dollar are bullish. These indicators provide real-time insight into how the market is processing the FOMC announcement.
 
-Fed guidance can matter more than the headline rate decision. The FOMC statement, the dot plot, and the press conference can all contain signals that override the rate decision itself. Professional traders focus on the entire package of information, not just the rate decision.
+Fed guidance can matter more than the headline rate decision. Professional traders focus on the entire package of information, not just the rate decision.
 
 Bitcoin should be analysed using both macro and technical factors. The FOMC event provides the fundamental catalyst, but technical analysis provides the entry and exit points, the risk management framework, and the confirmation signals that are essential for successful trading.
 

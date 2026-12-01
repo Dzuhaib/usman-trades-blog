@@ -1,8 +1,0 @@
-{
-  "crons": [
-    {
-      "path": "/api/seo-os/cron",
-      "schedule": "0 0 * * *"
-    }
-  ]
-}
